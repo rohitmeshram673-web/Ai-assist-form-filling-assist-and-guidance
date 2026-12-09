@@ -1,0 +1,6 @@
+{
+  "name": "FormEase AI",
+  "description": "An Intelligent Form Filling and Guidance System featuring AI-assisted form explanations, document OCR, smart validation, and eligibility checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
